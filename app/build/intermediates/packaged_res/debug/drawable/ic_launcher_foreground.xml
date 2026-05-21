@@ -1,0 +1,42 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Lobster body -->
+    <path
+        android:fillColor="#FF6B35"
+        android:pathData="M54,30 C60,30 70,35 75,45 C80,55 78,70 70,78 C62,86 46,86 38,78 C30,70 28,55 33,45 C38,35 48,30 54,30 Z"/>
+    <!-- Lobster tail -->
+    <path
+        android:fillColor="#FF8B5A"
+        android:pathData="M54,78 L48,90 L54,85 L60,90 Z"/>
+    <!-- Eyes -->
+    <circle
+        android:fillColor="#FFFFFF"
+        android:centerX="46"
+        android:centerY="45"
+        android:radius="4dp"/>
+    <circle
+        android:fillColor="#FFFFFF"
+        android:centerX="62"
+        android:centerY="45"
+        android:radius="4dp"/>
+    <circle
+        android:fillColor="#000000"
+        android:centerX="47"
+        android:centerY="46"
+        android:radius="2dp"/>
+    <circle
+        android:fillColor="#000000"
+        android:centerX="63"
+        android:centerY="46"
+        android:radius="2dp"/>
+    <!-- Claws -->
+    <path
+        android:fillColor="#FF6B35"
+        android:pathData="M32,55 C25,50 20,55 25,60 C30,65 35,60 32,55 Z"/>
+    <path
+        android:fillColor="#FF6B35"
+        android:pathData="M76,55 C83,50 88,55 83,60 C78,65 73,60 76,55 Z"/>
+</vector>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lobster Remote</string>
+    <string name="accessibility_service_description">Lobster Remote uses accessibility to control your phone remotely. It can tap, scroll, and type on any app.</string>
+    <string name="notification_channel_description">Remote control service notification</string>
+</resources>
